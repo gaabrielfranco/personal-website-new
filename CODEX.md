@@ -11,7 +11,7 @@
 ## Execution Policy
 
 - Prefer minimal, precise edits.
-- Install the locked formatter with `npm ci` and run `npx prettier . --check` before handing off edits.
+- Install the locked formatter with `npm ci`. Before every commit and before handing off edits, run `npx prettier . --check` from the repository root. Fix any reported formatting issues and rerun the check until it passes.
 - Preserve existing style and structure unless a change is required.
 - If any claim is not clearly supported by the paper or local files, stop and ask.
 - Keep formulas and thresholds exactly aligned with the paper.

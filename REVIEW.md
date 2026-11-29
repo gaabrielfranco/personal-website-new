@@ -138,5 +138,7 @@ Site overhaul (July 2026), branch `site-overhaul`. Log of all changes, grouped b
 
 ## Fix deploy and Prettier checks
 
-- Use Ruby 3.3 in the deploy and post-deploy link checks so `ruby/setup-ruby` can select a patch available on the runner.
-- Lock the Prettier and Liquid plugin versions, install them with `npm ci` in CI, and format `_layouts/bib.liquid`.
+- The deploy failed during Ruby setup because the Ubuntu 26.04 runner did not offer Ruby 3.3.5. The deploy and post-deploy link workflows now request Ruby 3.3 so `ruby/setup-ruby` can select an available patch.
+- The Prettier workflow installed newer formatter versions and flagged `_layouts/bib.liquid`. Commit `3f218d9` formatted that file, locked Prettier and its Liquid plugin, and switched CI to `npm ci` so it uses the same versions as a clean local install.
+- The [deploy](https://github.com/gaabrielfranco/gaabrielfranco.github.io/actions/runs/45087977265), [post-deploy link check](https://github.com/gaabrielfranco/gaabrielfranco.github.io/actions/runs/45088503029), and [Prettier check](https://github.com/gaabrielfranco/gaabrielfranco.github.io/actions/runs/45087976962) all passed on `3f218d9`.
+- Run `npx prettier . --check` from the repository root before every commit. Fix any reported formatting issues and rerun the check before committing.
