@@ -27,9 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a fifth-year Computer Science Ph.D. candidate at Boston University, advised by Prof. [Mark Crovella](https://www.cs.bu.edu/fac/crovella/). Before joining BU, I earned my BSc and MSc from the Federal University of Viçosa in Brazil, advised by Prof. [Giovanni Comarela](http://www.inf.ufes.br/~gc/).
+I am a Ph.D. candidate in computer science at Boston University, advised by Prof. [Mark Crovella](https://www.cs.bu.edu/fac/crovella/). I earned my BSc and MSc in computer science at the Federal University of Viçosa, advised by Prof. [Giovanni Comarela](http://www.inf.ufes.br/~gc/).
 
-My primary research focuses on the mechanistic interpretability of large language models (LLMs). I develop methods to uncover the causal drivers of model behavior, with a particular interest in the low-rank signals that arise within the attention mechanism.
+I study the mechanistic interpretability of large language models, with a particular interest in how representation geometry can help explain model behavior. My recent work has explored the spectral decomposition of model weights to study attention, showing how the resulting singular vectors relate to features and how they can be used to trace circuits and study model behavior. My work on attention and circuit tracing has appeared at ICML and NeurIPS.
 
 <!-- TODO(Gabriel): uncomment when the MIT postdoc is public (adjust wording/date as needed).
 Starting in 2027, I will join the Massachusetts Institute of Technology (MIT) as a postdoctoral researcher.
